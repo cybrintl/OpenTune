@@ -1,0 +1,23 @@
+{
+  "name": "opentune",
+  "private": true,
+  "version": "0.1.0",
+  "description": "OpenTune - one open web app for every audio device. Manage earbuds, headphones, DACs and MIDI gear from your browser, no vendor apps.",
+  "license": "AGPL-3.0-only",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @opentune/web dev",
+    "build": "pnpm -r --if-present build",
+    "test": "pnpm -r --if-present test",
+    "typecheck": "pnpm -r --if-present typecheck"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "@tailwindcss/oxide",
+      "unrs-resolver"
+    ]
+  }
+}

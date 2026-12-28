@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "edifier-xs3",
+  "brand": "Edifier",
+  "model": "XS3",
+  "category": "earbuds",
+  "transport": "ble-gatt",
+  "services": ["00000d03-0000-1000-8000-00805f9b34fb"],
+  "identification": {
+    "advertisedNames": ["EDIFIER XS3"],
+    "serviceUuids": ["00000d03-0000-1000-8000-00805f9b34fb"]
+  },
+  "protocol": "edifier-connex-v2",
+  "status": "capture-stage",
+  "features": [
+    "battery",
+    "anc",
+    "eq",
+    "touch",
+    "game-mode",
+    "prompt-volume",
+    "rename"
+  ],
+  "verifiedOn": [],
+  "commands": {
+    "batteryLr": "0xF2",
+    "gestureLeft": "0xF0",
+    "gestureRight": "0xF1"
+  },
+  "notes": "ConneX V2 framing AA/BB/CC/DD + 0xEC + CMD + LEN(2B BE) + DATA + SUM8 with commands 0xF2 (L/R battery), 0xF0/0xF1 (gestures) documented by EarLink (tested on firmware v1.0.4).",
+  "source": ["https://github.com/rxliuli/earlink"]
+}

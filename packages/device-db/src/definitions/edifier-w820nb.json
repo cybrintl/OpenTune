@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "edifier-w820nb",
+  "brand": "Edifier",
+  "model": "W820NB",
+  "category": "headphones",
+  "transport": "ble-gatt",
+  "services": ["00003800-0000-1000-8000-00805f9b34fb"],
+  "identification": {
+    "advertisedNames": ["EDIFIER W820NB"],
+    "serviceUuids": ["00003800-0000-1000-8000-00805f9b34fb"]
+  },
+  "protocol": "edifier-legacy-v1",
+  "status": "capture-stage",
+  "features": ["battery", "anc", "eq", "game-mode", "prompt-volume", "rename"],
+  "verifiedOn": [],
+  "commands": {},
+  "notes": "Frame format AA/BB/CC + LEN + CMD + DATA + CRC16 documented publicly by the EarLink project (tested on firmware v1.0.6). Command IDs beyond framing still need confirmation from captures.",
+  "source": ["https://github.com/rxliuli/earlink"]
+}

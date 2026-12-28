@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "generic-ble",
+  "brand": "Generic",
+  "model": "Unknown BLE device",
+  "category": "other",
+  "transport": "ble-gatt",
+  "services": [],
+  "identification": {
+    "advertisedNames": [],
+    "serviceUuids": []
+  },
+  "protocol": "unknown",
+  "status": "capture-stage",
+  "features": ["probe", "battery"],
+  "verifiedOn": [],
+  "commands": {},
+  "notes": "Fallback target: connect to any BLE device, enumerate services and capture notification frames with the Explorer, then contribute a new definition from the capture.",
+  "source": []
+}
