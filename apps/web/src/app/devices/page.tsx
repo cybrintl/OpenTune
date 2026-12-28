@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { deviceDefinitions } from "@opentune/device-db";
 
 export const metadata = { title: "Supported devices" };
@@ -63,9 +64,9 @@ export default function DevicesPage() {
           Request it
         </a>{" "}
         or capture it yourself with the{" "}
-        <a className="text-violet-400 hover:text-violet-300" href="/control">
+        <Link className="text-violet-400 hover:text-violet-300" href="/control">
           Explorer
-        </a>
+        </Link>
         .
       </p>
     </main>
