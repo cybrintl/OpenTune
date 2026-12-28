@@ -67,7 +67,8 @@ Node 22+ and pnpm required.
 3. The Explorer logs every service, characteristic and notification frame
 4. Press **Export capture** and open an issue with the device-request template
 
-See [packages/device-db/README.md](packages/device-db/README.md) for the
+The research landscape (projects studied, protocol sources, clean-interop rules) is
+in [docs/RESEARCH.md](docs/RESEARCH.md). See [packages/device-db/README.md](packages/device-db/README.md) for the
 definition format and [CONTRIBUTING.md](CONTRIBUTING.md) for safe
 reverse-engineering practices.
 
