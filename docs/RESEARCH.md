@@ -69,3 +69,9 @@ device-definition database pattern.
    every write must be confirmed by read-back.
 5. **Tested means tested**: a definition moves to `verified` only with real
    hardware evidence, never because docs looked right.
+
+## Deep dives
+
+- [OtoControl reverse-engineering report](research/otocontrol-reverse-engineering.md)
+  - the closest "OpenMouse for audio": live-site JS analysis, source study,
+  transports, catalogs, verdict, and what OpenTune should adopt.
