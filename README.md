@@ -6,6 +6,8 @@ Check battery, flip ANC, tune the equalizer, remap touch controls - for your
 earbuds, headphones, neckband, DAC or MIDI gear - straight from the browser.
 No per-brand apps. No accounts. No cloud between you and your device.
 
+**Try it live:** https://cybrintl.github.io/OpenTune/ (GitHub Pages, free)
+
 ## The problem
 
 Every audio device maker ships its own companion app. Own earbuds from three

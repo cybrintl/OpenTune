@@ -2,13 +2,14 @@
   "name": "OpenTune",
   "short_name": "OpenTune",
   "description": "One open web app for every audio device.",
-  "start_url": "/control",
+  "start_url": "control/",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#09090b",
   "theme_color": "#09090b",
   "icons": [
     {
-      "src": "/icon.svg",
+      "src": "icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
